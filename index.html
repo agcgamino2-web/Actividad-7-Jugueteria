@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toys for every Little One!</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3 sticky-top" id="main-nav">
+        <div class="container-fluid px-0 px-md-3">
+
+            <button class="navbar-toggler me-auto" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <a href="#Inicio" class="d-none d-md-block fw-bold text-uppercase me-5 text-decoration-none">
+                <span class="text-primary">Toys for every</span> <span class="text-warning">Little One!</span>
+            </a>
+
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menú</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-start flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bold text-dark" aria-current="page"
+                                href="#Inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#Promociones">Promociones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#Galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#Catalogo">Catálogo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#Contacto">Contacto</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-none d-lg-flex align-items-center ms-auto">
+                        <a href="#" class="text-dark me-2"><i class="bi bi-search"></i></a>
+                        <a href="#" class="text-dark me-2"><i class="bi bi-person"></i></a>
+                        <a href="#" class="text-dark me-2"><i class="bi bi-bag"></i></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="Inicio text-center d-flex align-items-center justify-content-center" id="Inicio">
+        <div class="container">
+            <h1 class="display-4 fw-bold hero-title">Toys for every <br> <span class="highlight">Little One!</span></h1>
+            <button class="btn btn-primary btn-lg mt-3">Comprar ahora</button>
+        </div>
+    </header>
+
+    <section class="Promociones" id="Promociones">
+        <div class="row g-0">
+            <div class="col-md-6">
+                <div
+                    class="promo-card-main promo-card-pink text-center text-white d-flex flex-column justify-content-end align-items-center">
+                    <h3 class="fw-bold mb-0">Oferta de temporada</h3>
+                    <p>HASTA UN 50%</p>
+                    <button class="btn btn-light btn-sm mb-3">Ver más</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="promo-card-main promo-card-blue text-center text-white d-flex flex-column justify-content-end align-items-center">
+                    <h3 class="fw-bold mb-0">Productos Nuevos</h3>
+                    <p>Los juguetes mas recientes</p>
+                    <button class="btn btn-light btn-sm mb-3">Explorar más</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row g-0">
+            <div class="col-lg-4 col-md-4">
+                <div
+                    class="promo-card-secondary promo-card-blue-light text-center text-white d-flex flex-column justify-content-end align-items-center">
+                    <h4 class="fw-bold mb-0">Descubre la diversion</h4>
+                    <p>AVENTURAS SIN FIN!</p>
+                    <button class="btn btn-primary btn-sm mb-3">Ver más</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4">
+                <div
+                    class="promo-card-secondary promo-card-yellow-light text-center text-white d-flex flex-column justify-content-end align-items-center">
+                    <h4 class="fw-bold mb-0">Juguetes de todas las marcas</h4>
+                    <p>Lo mejor en marcas!</p>
+                    <button class="btn btn-primary btn-sm mb-3">Ver más</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4">
+                <div
+                    class="promo-card-secondary promo-card-green-light text-center text-white d-flex flex-column justify-content-end align-items-center">
+                    <h4 class="fw-bold mb-0">Productos de calidad</h4>
+                    <p>Lo mejor en jugueteria!</p>
+                    <button class="btn btn-primary btn-sm mb-3">Ver más</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="Galeria py-5 bg-light" id="Galeria">
+        <h2 class="text-center mb-5 fw-bold">Galeria</h2>
+        <div class="row g-0 justify-content-center">
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-1.jpg" alt="Galeria item 1"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-2.png" alt="Galeria item 2"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-3.png" alt="Galeria item 3"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-4.png" alt="Galeria item 4"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-5.png" alt="Galeria item 5"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-6.png" alt="Galeria item 6"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-7.png" alt="Galeria item 7"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+            <div class="col-6 col-md-3 gallery-item">
+                <img src="images/gal-8.png" alt="Galeria item 8"
+                    class="img-fluid rounded-0 shadow-sm">
+            </div>
+        </div>
+    </section>
+
+    <section class="Catalogo py-5" id="Catalogo">
+        <h2 class="text-center mb-5 fw-bold">Nuestro Catalogo</h2>
+        <div class="row g-0">
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-1.jpg" class="card-img-top p-0"
+                        alt="Producto 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Hot Wheels Mario Kart Pista Senda Arcoíris</h5>
+                        <p class="fw-bold text-primary">$4699.99</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-2.jpg" class="card-img-top p-0"
+                        alt="Producto 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Barbie Casa Malibú HCD50</h5>
+                        <p class="fw-bold text-primary">$2349.00</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-3.jpg" class="card-img-top p-0"
+                        alt="Producto 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Juego de Mesa Ahorcado</h5>
+                        <p class="fw-bold text-primary">$499.50</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-4.jpg" class="card-img-top p-0"
+                        alt="Producto 4">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Disney Pixar Toy Story Figura de Acción Rex</h5>
+                        <p class="fw-bold text-primary">$1499.99</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-5.jpg" class="card-img-top p-0"
+                        alt="Producto 5">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Libro para Colorear</h5>
+                        <p class="fw-bold text-primary">$95.00</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-6.jpg" class="card-img-top p-0"
+                        alt="Producto 6">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Gabby’s Dollhouse, Casa de muñecas Festiva</h5>
+                        <p class="fw-bold text-primary">$2599.00</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-7.jpg" class="card-img-top p-0"
+                        alt="Producto 7">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Disney Pixar Toy Story 12" HFY25</h5>
+                        <p class="fw-bold text-primary">$520.75</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-8.jpg" class="card-img-top p-0"
+                        alt="Producto 8">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">F-P RÍE Y APRENDE TABLET DE APRENDIZAJE CRECE CONMIGO AZUL hxb82</h5>
+                        <p class="fw-bold text-primary">$299.00</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 d-none d-lg-block">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-9.jpg" class="card-img-top p-0"
+                        alt="Producto 9">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Lego Iconic 40524 Girasoles</h5>
+                        <p class="fw-bold text-primary">$349.99</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 d-none d-lg-block">
+                <div class="card h-100 text-center border-0 shadow-sm catalog-item rounded-0">
+                    <img src="images/pro-10.jpg" class="card-img-top p-0"
+                        alt="Producto 10">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Lego Speed Champions Auto de Carreras de Fórmula 1 McLaren 2023</h5>
+                        <p class="fw-bold text-primary">$407.90</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Añadir</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white py-4" id="Contacto">
+        <div class="container text-center">
+            <p>&copy; 2025 Toys for every Little One! - AGC / LEVN405.</p>
+            <div class="social-icons mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-youtube fs-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
